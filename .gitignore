@@ -1,0 +1,16 @@
+.DS_Store
+
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual envs
+.venv
+data/
+.ruff_cache/
+
+# Environment variables
+.env

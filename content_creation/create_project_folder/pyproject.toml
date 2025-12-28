@@ -1,0 +1,10 @@
+[project]
+name = "create-project-structure"
+version = "1.0"
+description = "Create a simple project structure for my content"
+readme = "README.md"
+requires-python = ">= 3.14"
+dependencies = [
+    "python-dotenv>=1.2.1",
+    "ruff>=0.14.10",
+]
