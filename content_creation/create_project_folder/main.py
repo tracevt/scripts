@@ -26,12 +26,11 @@ def create_youtube_folders():
     project_title = args.project_title.replace(" ", "_")
     is_stream = args.livestream
 
-    # 2. Create Folder Name with Date (YYYY-MM-DD_Title)
     date_prefix = datetime.now().strftime("%Y-%m-%d")
     folder_name = f"{date_prefix}_{project_title}"
     project_path = os.path.join(base_path, folder_name)
 
-    # 4. Define the Standard Structure
+
     folders = [
         "01_Footage/A-Roll",
         "01_Footage/B-Roll",
@@ -44,12 +43,11 @@ def create_youtube_folders():
         "06_Marketing_Thumbnails",
     ]
 
-    # 5. Add Stream-specific folders if needed
     if is_stream:
         folders.append("01_Footage/Raw_VOD")
         folders.append("01_Footage/Selects_Cuts")
 
-    # 6. Create the Folders
+
     try:
         if not os.path.exists(project_path):
             os.makedirs(project_path)

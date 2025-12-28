@@ -26,4 +26,4 @@ Where
 
 Notes:
 
-Don't forget to set the `CHANNEL_PATH` environment variable where you would like to save the folder structure, this needs to be set in the `.env` file
+Don't forget to set the `CHANNEL_PATH` environment variable where you would like to save the folder structure, this can be set in the `.env` file or it can be done via the terminal using `export CHANNEL_PATH="..."`
